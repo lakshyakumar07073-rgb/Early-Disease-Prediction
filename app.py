@@ -832,13 +832,4 @@ elif page == "About Project":
    
 
 
-# =====================================================
-# 14. FOOTER
-# =====================================================
 
-st.divider()
-
-st.caption(
-    "ICT654 | Early Disease Prediction and Risk Assessment "
-    "Using Machine Learning | Academic Prototype"
-)
