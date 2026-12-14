@@ -522,7 +522,11 @@ if page == "Home":
         "### Machine Learning Based Healthcare Assessment System"
     )
 
-    
+    st.write(
+        "An integrated academic prototype for preliminary "
+        "Heart Disease and Breast Cancer risk assessment "
+        "using machine learning."
+    )
 
     st.divider()
 
