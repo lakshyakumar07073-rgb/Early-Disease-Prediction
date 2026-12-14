@@ -499,11 +499,7 @@ def prediction_page(disease, dataframe, target):
                 f"Selected Model: {selected_model}"
             )
 
-            st.warning(
-                "This is a machine learning classification "
-                "output, not a confirmed medical diagnosis. "
-                "Consult a qualified healthcare professional."
-            )
+           
 
         except Exception as error:
 
